@@ -1,0 +1,47 @@
+Next Gen Creative Systems
+Automotive concept studies
+
+Vehicle artwork and 3D models
+
+Porsche 911 Turbo S with interior by n.brizitskaya
+https://sketchfab.com/3d-models/porsche-911-with-interior-877b1bc1739f4a2bb65d62fd7ffd9f75
+CC BY 4.0
+Door aligned, number plate removed and headlamp material isolated. Paint, seat and interior materials were adapted for the configurators.
+
+Toyota Supra A90 by lbrtwlk
+https://sketchfab.com/3d-models/toyota-supra-mk5-a90-30528ef37af844919074498f979b9515
+CC BY 4.0
+Original geometry retained, body finish adapted.
+
+Honda e 2021 by Alex Murias / Xlay3D
+https://sketchfab.com/3d-models/free-honda-e-detailed-interior-2021-814cf3f8cfd64594b1c4f96e873c3cef
+CC BY 4.0
+Floor, presentation text and plates removed. Roof, spoiler and lens materials separated.
+
+Porsche 911 Turbo 1975 by Lionsharp Studios
+https://sketchfab.com/3d-models/free-1975-porsche-911-930-turbo-8568d9d14a994b9cae59499f0dbed21e
+CC BY 4.0
+Presentation plane, coat shell and plates removed. Lighting and lenses separated.
+
+Custom Audi R8 by wallon
+https://sketchfab.com/3d-models/audi-r8-e17e438f076f4427a58d93aa779edaed
+CC BY 4.0
+Plates removed. Glazing, front lamps and lens separated.
+
+CC BY 4.0 licence
+https://creativecommons.org/licenses/by/4.0/
+
+Additional vehicle picker thumbnails
+
+Porsche 911 Carrera 4S by Lionsharp Studios
+https://sketchfab.com/3d-models/free-porsche-911-carrera-4s-d01b254483794de3819786d93e0e1ebf
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Presentation plane, coat shell and plates removed. Rear emitter separated.
+
+BMW 1 Series M Coupé by Mike Pan
+https://blendswap.com/blend/4066
+CC BY-SA, version unspecified on the creator listing.
+One car exported. Plate and mount removed, front rim repaired and lighting materials adapted.
+
+Web models were optimised for display. Studio recordings and screenshots were cropped and encoded for the web. Vehicle finishes are illustrative. Model authors retain their respective credits and licences. The vehicle manufacturers and material suppliers do not sponsor these studies.
