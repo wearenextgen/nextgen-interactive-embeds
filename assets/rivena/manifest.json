@@ -1,0 +1,112 @@
+[
+  {
+    "id": "01",
+    "name": "Logo · Black",
+    "giphy": "https://giphy.com/stickers/ilHE1FYReQsZNtvDcu",
+    "animated": "01.webp",
+    "still": "01-still.webp",
+    "width": 256,
+    "height": 245,
+    "background": "light",
+    "durationMs": 2400
+  },
+  {
+    "id": "02",
+    "name": "Logo · Gold",
+    "giphy": "https://giphy.com/stickers/7bXWXsagFUlSSOl9XK",
+    "animated": "02.webp",
+    "still": "02-still.webp",
+    "width": 256,
+    "height": 245,
+    "background": "dark",
+    "durationMs": 2400
+  },
+  {
+    "id": "03",
+    "name": "Logo · White",
+    "giphy": "https://giphy.com/stickers/hLxgZ8PKkcVVrbg6qv",
+    "animated": "03.webp",
+    "still": "03-still.webp",
+    "width": 256,
+    "height": 245,
+    "background": "dark",
+    "durationMs": 2400
+  },
+  {
+    "id": "04",
+    "name": "Salon scissors",
+    "giphy": "https://giphy.com/stickers/f8dEeQz1dmhz4hRLT6",
+    "animated": "04.webp",
+    "still": "04-still.webp",
+    "width": 251,
+    "height": 256,
+    "background": "dark",
+    "durationMs": 2400
+  },
+  {
+    "id": "05",
+    "name": "Blow dryer",
+    "giphy": "https://giphy.com/stickers/6y4dwKrCTk5xmJUbDg",
+    "animated": "05.webp",
+    "still": "05-still.webp",
+    "width": 256,
+    "height": 159,
+    "background": "dark",
+    "durationMs": 2400
+  },
+  {
+    "id": "06",
+    "name": "New Hair by Rivena",
+    "giphy": "https://giphy.com/stickers/XZq49pGr8xoskvYAqc",
+    "animated": "06.webp",
+    "still": "06-still.webp",
+    "width": 256,
+    "height": 115,
+    "background": "dark",
+    "durationMs": 2400
+  },
+  {
+    "id": "07",
+    "name": "Blowout by Rivena",
+    "giphy": "https://giphy.com/stickers/BnfVXmKBP7FYTsDngC",
+    "animated": "07.webp",
+    "still": "07-still.webp",
+    "width": 256,
+    "height": 112,
+    "background": "dark",
+    "durationMs": 2400
+  },
+  {
+    "id": "08",
+    "name": "Curls by Rivena",
+    "giphy": "https://giphy.com/stickers/xKQhWsXxB3GfWYrlFV",
+    "animated": "08.webp",
+    "still": "08-still.webp",
+    "width": 256,
+    "height": 137,
+    "background": "dark",
+    "durationMs": 2400
+  },
+  {
+    "id": "09",
+    "name": "Hair by Rivena · White",
+    "giphy": "https://giphy.com/stickers/0VArKrtdPXKxRZGoNZ",
+    "animated": "09.webp",
+    "still": "09-still.webp",
+    "width": 400,
+    "height": 198,
+    "background": "dark",
+    "durationMs": 2000
+  },
+  {
+    "id": "10",
+    "name": "Hair by Rivena · Black",
+    "giphy": "https://giphy.com/stickers/Mi7UIDqX9ZRaITYFFc",
+    "animated": "10.webp",
+    "still": "10-still.webp",
+    "width": 400,
+    "height": 198,
+    "background": "light",
+    "durationMs": 2000
+  }
+]
