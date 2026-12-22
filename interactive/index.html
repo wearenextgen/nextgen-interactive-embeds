@@ -96,7 +96,7 @@
     <div class="panels">
       <section class="panel" id="panel-portal" role="tabpanel" aria-labelledby="tab-portal">
         <div class="panel-grid">
-          <div class="copy"><p class="eyebrow">Client portal demo</p><h2>Review <span class="accent">artwork</span></h2><p class="lede">Clients can approve a design or ask for changes in one place. Try both options here. Nothing is sent.</p><a class="cta" href="/contact?project=client-portal">Plan a client portal</a></div>
+          <div class="copy"><p class="eyebrow">Client portal demo</p><h2>Review <span class="accent">artwork</span></h2><p class="lede">Clients can approve a design or ask for changes in one place. Try both options here. Nothing is sent.</p><a class="cta" href="https://wearenextgen.io/contact?project=client-portal">Plan a client portal</a></div>
           <div class="stage">
             <div class="plastic" aria-label="Sample artwork approval">
               <div class="chrome"><span>Campaign artwork · Version 4</span><span class="lights" aria-hidden="true"><i></i><i></i></span></div>
@@ -107,7 +107,7 @@
       </section>
       <section class="panel" id="panel-tool" role="tabpanel" aria-labelledby="tab-tool" hidden>
         <div class="panel-grid">
-          <div class="copy"><p class="eyebrow">Back2Health</p><h2>A personal <span class="accent">invite</span></h2><p class="lede">Back2Health invited guests to explore its Clinical Series. See how the invitation works in three screens.</p><a class="cta" href="/contact?project=b2h-private-walkthrough">Discuss an invitation</a></div>
+          <div class="copy"><p class="eyebrow">Back2Health</p><h2>A personal <span class="accent">invite</span></h2><p class="lede">Back2Health invited guests to explore its Clinical Series. See how the invitation works in three screens.</p><a class="cta" href="https://wearenextgen.io/contact?project=b2h-private-walkthrough">Discuss an invitation</a></div>
           <div class="stage">
             <div class="b2h-stage"><figure class="b2h-media"><img data-b2h-image src="assets/b2h-invitation-hero-desktop.jpg" alt="Desktop view of a personalized Back2Health invitation for the fictional recipient Nefeli"></figure><div class="b2h-controls"><div class="caption" aria-live="polite" aria-atomic="true"><span class="b2h-count" data-b2h-count>01 / 03</span><strong data-b2h-title>Welcome</strong><p data-b2h-copy>Each guest receives an invitation with their name.</p></div><div class="arrows"><button type="button" data-b2h-prev aria-label="Show previous invitation screen">←</button><button type="button" data-b2h-next aria-label="Show next invitation screen">→</button></div></div></div>
           </div>
@@ -115,7 +115,7 @@
       </section>
       <section class="panel" id="panel-game" role="tabpanel" aria-labelledby="tab-game" hidden>
         <div class="panel-grid">
-          <div class="copy"><p class="eyebrow">Browser game</p><h2>Play as <span class="accent">Klarinos</span></h2><p class="lede">Help Klarinos collect 20 cherries in 40 seconds. Use the arrows on screen or your keyboard.</p><a class="cta" href="/contact?project=interactive-experience">Plan a branded game</a></div>
+          <div class="copy"><p class="eyebrow">Browser game</p><h2>Play as <span class="accent">Klarinos</span></h2><p class="lede">Help Klarinos collect 20 cherries in 40 seconds. Use the arrows on screen or your keyboard.</p><a class="cta" href="https://wearenextgen.io/contact?project=interactive-experience">Plan a branded game</a></div>
           <div class="stage"><div class="game-shell"><iframe src="https://wearenextgen.github.io/Alien-Retro-Game-Embed/?embed=1" title="Klarinos arcade game" loading="lazy"></iframe></div></div>
         </div>
       </section>
@@ -143,7 +143,6 @@
         window.addEventListener('load',updateHeight);
         updateHeight();
       }
-      document.querySelectorAll('a.cta[href^="/"]').forEach(a=>a.href=`https://wearenextgen.io${a.getAttribute('href')}`);
       const arcade=document.querySelector('.game-shell iframe');
       arcade.addEventListener('load',()=>{
         // Only the studio's same-origin embed exposes its document.
