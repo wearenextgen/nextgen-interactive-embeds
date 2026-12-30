@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 467 115" width="467" height="115"><title>Last Wash</title>
+<defs><linearGradient id="wash" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#1488f0"/><stop offset=".48" stop-color="#094bb6"/><stop offset="1" stop-color="#063581"/></linearGradient>
+<linearGradient id="last" x2="0" y2="1"><stop stop-color="#22caff"/><stop offset=".5" stop-color="#008ed9"/><stop offset="1" stop-color="#0070cb"/></linearGradient>
+<g id="lozenge" fill="none" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="url(#last)"><path d="M12 14V82H49"/><path id="a" d="M99 81V39M98 49C86 28 59 38 59 62C59 85 85 94 98 72"/><path id="s" d="M147 44C144 36 116 35 116 48S148 55 148 72Q148 83 132 83Q119 83 114 77"/><path d="M172 24V69Q172 86 188 81M160 43H189"/></g>
+<g stroke="url(#wash)"><path d="M209 15L222 78Q224 86 228 78L249 21L264 79Q265 86 270 78L295 14"/><use href="#a" x="235"/><use href="#s" x="235"/><path d="M401 14V81M401 56Q406 38 422 39Q440 39 440 58V81"/></g></g></defs>
+<g transform="translate(20 6) skewX(-11)"><use href="#lozenge"/><path d="M15 103Q114 84 219 101Q339 120 436 91Q342 110 221 95Q109 78 15 103" fill="#04b6eb"/></g></svg>
